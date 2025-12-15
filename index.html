@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Catatan Tugas - Single Linked List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Catatan Tugas</h2>
+
+      <!-- Input Data -->
+      <input type="text" id="tugas" placeholder="Nama Tugas" />
+      <input type="text" id="deadline" placeholder="Deadline" />
+
+      <button onclick="insertLast()">Tambah Tugas</button>
+      <button class="hapus" onclick="deleteFirst()">Hapus Tugas Pertama</button>
+
+      <h3>Daftar Tugas</h3>
+
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Tugas</th>
+            <th>Deadline</th>
+          </tr>
+        </thead>
+        <tbody id="data"></tbody>
+      </table>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
